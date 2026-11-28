@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "⚡ Diagnóstico do Ecossistema (Super Status)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File ./super_status.ps1",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "📸 Abrir Central de Fotos no Windows Explorer",
+      "type": "shell",
+      "command": "explorer.exe C:\\Users\\SC\\Fotos",
+      "presentation": {
+        "reveal": "never"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "💾 Fazer Backup das Memórias dos Agentes",
+      "type": "shell",
+      "command": "powershell -Command \"$bkp = 'D:\\OpenClaw\\bkp_memorias_' + (Get-Date -Format 'yyyyMMdd_HHmm'); New-Item -ItemType Directory -Force -Path $bkp | Out-Null; Copy-Item 'D:\\OpenClaw\\agents\\*\\MEMORY.md' -Destination $bkp -Recurse -Force; Write-Host '✅ Backup salvo em:' $bkp -ForegroundColor Green\"",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🤖 Verificar Gateway OpenClaw (Porta 18789)",
+      "type": "shell",
+      "command": "powershell -Command \"Test-NetConnection -ComputerName 127.0.0.1 -Port 18789\"",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

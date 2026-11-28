@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "name": "🚀 OpenClaw Core & Agentes",
+      "path": "."
+    },
+    {
+      "name": "📸 Central de Fotos & Mídias",
+      "path": "C:\\Users\\SC\\Fotos"
+    },
+    {
+      "name": "⚙️ OpenClaw Runtime & Configs",
+      "path": "C:\\Users\\SC\\.openclaw"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/.tmp.driveupload": true,
+      "**/*.pyc": true,
+      "**/__pycache__": true
+    },
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true
+  }
+}

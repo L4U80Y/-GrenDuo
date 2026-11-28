@@ -1,0 +1,14 @@
+# Google Drive sync temp folders
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# Windows shortcuts
+*.lnk
+
+# Secrets / environment variables
+.env
+*.key
+*.pem
+
+# Large video files (above GitHub 100 MB limit)
+*.mp4

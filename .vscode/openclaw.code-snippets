@@ -1,0 +1,36 @@
+{
+  "Entrada de Memória de Agente": {
+    "scope": "markdown",
+    "prefix": "agent-log",
+    "body": [
+      "### $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE - ${1:Título do Evento ou Decisão}",
+      "- **Contexto:** ${2:Descrição sucinta do cenário}",
+      "- **Decisão / Ação:** ${3:O que foi alinhado ou executado}",
+      "- **Alinhamento:** ${4:Participantes envolvidos (Usuário, Andrea, Nycia, Psico)}",
+      "- **Impacto Durável:** ${5:Regra ou diretriz estabelecida}",
+      ""
+    ],
+    "description": "Insere uma entrada padronizada de histórico durável para o arquivo MEMORY.md de qualquer agente"
+  },
+  "Diretriz Executiva para Agentes": {
+    "scope": "markdown",
+    "prefix": "agent-directive",
+    "body": [
+      "> [!IMPORTANT]",
+      "> **Diretriz de Governança (${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE})**",
+      "> - **Agente Alvo:** ${1|Nycia (Local),Andrea (Global),Psico (Clínico),Todos|}",
+      "> - **Regra:** ${2:Descrição mandatória da diretriz}",
+      "> - **Custo Máximo:** Custo Zero (Gemini 3.8 Flash)",
+      ""
+    ],
+    "description": "Gera um bloco de alerta de governança executiva para os agentes"
+  },
+  "Link para Central de Fotos": {
+    "scope": "markdown",
+    "prefix": "foto-link",
+    "body": [
+      "[${1:Nome da Foto}](file:///C:/Users/SC/Fotos/${2:arquivo.png})"
+    ],
+    "description": "Insere um link padronizado para a pasta central de Fotos"
+  }
+}
